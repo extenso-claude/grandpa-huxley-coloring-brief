@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Grandpa Huxley — Activity &amp; Coloring Book · Designer Brief</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --dark:#1a1410; --dark2:#221a13; --panel:#2b2118; --line:#3d3022;
+    --cream:#f0e6d2; --cream-dim:#cdbfa3; --gold:#c9a84c; --gold-soft:#d9bf76;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:radial-gradient(120% 80% at 50% -10%, #2a2016 0%, var(--dark) 55%, #120d09 100%);
+    color:var(--cream); font-family:"EB Garamond", Georgia, serif; font-size:18px; line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  .wrap{max-width:860px; margin:0 auto; padding:0 22px 90px}
+  header.hero{text-align:center; padding:74px 0 34px}
+  .eyebrow{font-family:"Cormorant Garamond",serif; letter-spacing:.32em; text-transform:uppercase;
+    font-size:13px; color:var(--gold); margin-bottom:18px}
+  h1{font-family:"Cormorant Garamond",serif; font-weight:700; font-size:clamp(34px,6vw,52px);
+    line-height:1.08; margin:0 0 16px; color:#fbf4e3}
+  .lede{font-size:clamp(18px,2.4vw,21px); color:var(--cream-dim); max-width:660px; margin:0 auto; font-style:italic}
+  .lamp{font-size:30px; color:var(--gold); margin:30px 0 6px}
+  .rule{border:none; height:1px; background:linear-gradient(90deg,transparent,var(--line),transparent); margin:46px 0}
+  h2{font-family:"Cormorant Garamond",serif; font-weight:600; font-size:27px; color:var(--gold-soft);
+    margin:0 0 14px; display:flex; align-items:center; gap:10px}
+  h2 .n{font-size:15px; color:var(--gold); border:1px solid var(--line); border-radius:50%;
+    width:30px; height:30px; display:inline-flex; align-items:center; justify-content:center; flex:none}
+  p{margin:0 0 16px}
+  ul{margin:0 0 8px; padding-left:0; list-style:none}
+  li{position:relative; padding-left:24px; margin-bottom:10px}
+  li::before{content:"✦"; color:var(--gold); position:absolute; left:0; top:1px; font-size:13px}
+  .cards{display:grid; grid-template-columns:1fr; gap:16px; margin-top:6px}
+  a.card{display:block; text-decoration:none; color:inherit; background:linear-gradient(180deg,var(--panel),var(--dark2));
+    border:1px solid var(--line); border-radius:14px; padding:20px 22px; transition:.2s}
+  a.card:hover{border-color:var(--gold); transform:translateY(-2px); box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .card .t{font-family:"Cormorant Garamond",serif; font-size:22px; color:#fbf4e3; margin-bottom:4px; display:flex; align-items:center; gap:10px}
+  .card .d{color:var(--cream-dim); font-size:16px; line-height:1.5}
+  .card .go{color:var(--gold); font-size:14px; letter-spacing:.06em; margin-top:10px; display:inline-block}
+  ol.steps{counter-reset:s; padding-left:0; list-style:none; margin:0}
+  ol.steps li{counter-increment:s; padding-left:46px; margin-bottom:14px}
+  ol.steps li::before{content:counter(s); color:var(--dark); background:var(--gold); font-weight:700;
+    width:30px; height:30px; border-radius:50%; display:flex; align-items:center; justify-content:center;
+    position:absolute; left:0; top:0; font-family:"Cormorant Garamond",serif; font-size:16px}
+  .rules li{padding-left:26px}
+  .rules li b{color:var(--cream)}
+  .rules li::before{content:"●"; font-size:9px; top:4px}
+  .callout{background:rgba(201,168,76,.08); border:1px solid var(--line); border-left:3px solid var(--gold);
+    border-radius:10px; padding:16px 20px; color:var(--cream-dim); font-size:16px; margin-top:18px}
+  footer{text-align:center; color:var(--cream-dim); font-style:italic; margin-top:54px; font-size:16px}
+  .foot-lamp{color:var(--gold); font-size:22px; display:block; margin-bottom:10px}
+  @media(min-width:620px){ .cards{grid-template-columns:1fr 1fr} a.card.wide{grid-column:1 / -1} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="eyebrow">Project Brief · Starter Kit</div>
+    <h1>The Grandpa Huxley<br>Activity &amp; Coloring Book</h1>
+    <div class="lamp">🪔</div>
+    <p class="lede">Wisdom from great minds across all of history, drawn into calm, hidden-message activities for the quiet hours before sleep.</p>
+  </header>
+
+  <hr class="rule">
+
+  <section>
+    <h2>The book, in one breath</h2>
+    <p>We're making a <b>black-and-white adult activity &amp; coloring book</b> in the Grandpa Huxley voice — lamplit, unhurried, kind. Each page hides a small piece of wisdom (a Stoic line, yes, but also Lao&nbsp;Tzu, Marie&nbsp;Curie, Carl&nbsp;Jung, Van&nbsp;Gogh, Shackleton…) inside a gentle activity: a breathing trace, a finger labyrinth, a mystery mosaic, a cipher, a reflective page. It's a screen-free wind-down for the adults who lie awake — our <b>“nightlings.”</b></p>
+    <p style="color:var(--cream-dim)">This kit is your <b style="color:var(--cream)">starting ground</b>. Everything here is a first draft to test against real pages — we'll learn what works and choose the winners together.</p>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>What we're going for</h2>
+    <ul>
+      <li>Calm, <b>no-fail, large-print</b> activities — nothing that can be “lost” or done “wrong.”</li>
+      <li>A <b>hidden message or lesson</b> on (almost) every page.</li>
+      <li>Wisdom from <b>all of history</b> — philosophers, scientists, explorers, psychologists, poets — not only the Stoics.</li>
+      <li>One cohesive look: warm lamplight, a <b>recurring lantern/owl</b> to find, a consistent border.</li>
+      <li>Pure <b>black &amp; white</b> line art, print-ready at 8.5&nbsp;×&nbsp;11.</li>
+    </ul>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Your three resources</h2>
+    <div class="cards">
+      <a class="card wide" href="https://docs.google.com/spreadsheets/d/1KfdkURB_lEjB3_mDLOXu-hpn62nHxfHyZUKfDAdzkSE/edit" target="_blank" rel="noopener">
+        <div class="t">📋 Designer Kit — Google Sheet</div>
+        <div class="d">Your main workbench. 20 designed activities with step-by-step instructions, <b>web-verified quotes</b>, a <b>B/W AI art prompt</b> and an <b>AI answer-key prompt</b> for each — plus asset prompts (cover, mascot, dividers…), a 30-name thinkers roster, a reference library of live examples, and the production rules. <b>Open the “Start Here” tab first.</b></div>
+        <span class="go">Open the kit →</span>
+      </a>
+      <a class="card" href="https://github.com/extenso-claude/grandpa-huxley-coloring-brief/blob/main/research-report.md" target="_blank" rel="noopener">
+        <div class="t">📖 Research Report</div>
+        <div class="d">The “why”: the full menu of activity types, what's actually calming, what adults love, and how it all fits the channel.</div>
+        <span class="go">Read it →</span>
+      </a>
+      <a class="card" href="https://docs.google.com/spreadsheets/d/1ay-jix3OQ3LlnIwqiyIwscnQcYXE1luPlErkHUNG8bk/edit" target="_blank" rel="noopener">
+        <div class="t">📊 Deep-Research Data</div>
+        <div class="d">The same research as a sortable spreadsheet — taxonomy, calm rankings, market notes.</div>
+        <span class="go">Browse the data →</span>
+      </a>
+    </div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>How to start</h2>
+    <ol class="steps">
+      <li>Read the Sheet's <b>“Start Here”</b> tab (about 5 minutes).</li>
+      <li>Pick <b>2–3 activity types</b> from the “Activities” tab that appeal to you.</li>
+      <li>Build <b>one test page each</b> — AI for the decorative art, code/hand for the text &amp; the puzzle.</li>
+      <li>Render at <b>300&nbsp;DPI, look hard</b>, and iterate. Keep a quick “what worked / what didn't” note.</li>
+    </ol>
+    <div class="callout">Start small. Two strong test pages tell us more than ten rushed ones — and they're how we'll decide which activities make the real book.</div>
+  </section>
+
+  <hr class="rule">
+
+  <section>
+    <h2>Six rules that keep it on the rails</h2>
+    <ul class="rules">
+      <li><b>1 · Black &amp; white only.</b> Pure black line on white — no color, no grayscale, anywhere.</li>
+      <li><b>2 · AI draws the art; you build the words &amp; puzzles.</b> Image AI garbles text and makes <i>unsolvable</i> mazes, grids, and dot-numbering. Generate those in code or by hand, then verify. (Every prompt in the kit describes scenery only — on purpose.)</li>
+      <li><b>3 · Verify every quote.</b> Fake/misattributed quotes are everywhere. The 20 in the kit are already sourced — verify any line you add from the roster before it prints.</li>
+      <li><b>4 · Solvable + answer key.</b> Every puzzle provably solvable; every page gets a solution. The AI “answer-key” art is only the frame — the real path/numbers come from the actual puzzle.</li>
+      <li><b>5 · Honest calm.</b> Say “felt calm / a screen-free wind-down,” never “clinically proven” or “reduces anxiety.” Only the breathing page has firm physiology — keep even that modest.</li>
+      <li><b>6 · Spec &amp; cohesion.</b> 2550&nbsp;×&nbsp;3300&nbsp;px, 0.5″ safe margin, single-sided, large-print line weights; a recurring mascot and one border tie the book together.</li>
+    </ul>
+  </section>
+
+  <footer>
+    <span class="foot-lamp">🪔</span>
+    A starting ground, not a finish line — we'll refine as you learn what works.<br>
+    Let the next good page find us when we need it.
+  </footer>
+
+</div>
+</body>
+</html>
